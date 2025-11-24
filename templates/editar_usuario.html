@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-card">
+  <h2>Editar Usuario</h2>
+  <form method="POST" action="{{ url_for('editar_usuario', id=usuario._id) }}">
+    <input name="nombre" value="{{ usuario.nombre }}" required>
+    <input name="email" value="{{ usuario.email }}" required>
+    <input name="password" placeholder="Nueva contraseña (opcional)">
+    <button type="submit">Guardar cambios</button>
+  </form>
+</div>
+{% endblock %}

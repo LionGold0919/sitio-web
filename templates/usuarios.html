@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card large">
+  <h2>Usuarios</h2>
+
+  <form method="GET" action="{{ url_for('usuarios') }}">
+    <input name="q" placeholder="Buscar por nombre">
+    <button type="submit">Buscar</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr><th>Nombre</th><th>Email</th><th>Acciones</th></tr>
+    </thead>
+    <tbody>
+      {% for u in usuarios %}
+      <tr>
+        <td>{{ u.nombre }}</td>
+        <td>{{ u.email }}</td>
+        <td>
+          <a href="{{ url_for('editar_usuario', id=u._id) }}">Editar</a>
+          <form method="POST" action="{{ url_for('eliminar_usuario', id=u._id) }}" style="display:inline">
+            <button type="submit" onclick="return confirm('Eliminar usuario?')">Eliminar</button>
+          </form>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

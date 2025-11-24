@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+  <h1>Ka'ambes</h1>
+  <p>Bienvenido a la plataforma. Explora los contenidos:</p>
+
+  <div class="grid">
+    {% for c in contenidos %}
+      <div class="card">
+        <h3>{{ c.titulo }}</h3>
+        <p>{{ c.descripcion }}</p>
+        <a href="{{ url_for('page', slug=c.ruta|replace('static/html/','') ) }}">Abrir</a>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

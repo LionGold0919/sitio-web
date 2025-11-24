@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-card">
+  <h2>{% if contenido %}Editar{% else %}Nuevo{% endif %} contenido</h2>
+  <form method="POST" action="{% if contenido %}{{ url_for('editar_contenido', id=contenido._id) }}{% else %}{{ url_for('nuevo_contenido') }}{% endif %}">
+    <input name="titulo" value="{{ contenido.titulo if contenido else '' }}" placeholder="Título" required>
+    <input name="ruta" value="{{ contenido.ruta if contenido else '' }}" placeholder="Ruta (ej: static/html/pagina.html)" required>
+    <textarea name="descripcion" placeholder="Descripción">{{ contenido.descripcion if contenido else '' }}</textarea>
+    <button type="submit">Guardar</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-card">
+  <h2>Iniciar sesión</h2>
+  <form method="POST" action="{{ url_for('login') }}">
+    <input name="email" type="email" placeholder="Correo" required>
+    <input name="password" type="password" placeholder="Contraseña" required>
+    <button type="submit">Entrar</button>
+  </form>
+</div>
+{% endblock %}

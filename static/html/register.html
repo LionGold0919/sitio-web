@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="preconnect" href="https://fonts-googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts-googleapis.com/css2?family=Raleway:wght@500&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            outline: 0;
+            font-family: 'Work San', sans-serif;
+        }
+        body{
+            font-family: 'Roboto', sans-serif;
+            background-image: url('/static/img/Jaguar2.jpg'); 
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        section {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        section aside {
+            width: 30%;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 100px;
+            box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.5);
+        }
+
+        section aside h1 {
+            font-size: 30px;
+            color: #363636;
+            text-align: center;
+        }
+
+        section aside h2 {
+            font-size: 20px;
+            text-align: center;
+            margin: 10px 0;
+            color: #555;
+            font-weight: normal;
+        }
+
+        input[type=text],
+        input[type=password] {
+            width: calc(100% - 50px);
+            padding: 10px 10px;
+            font-size: 16px;
+            margin: 8px 0;
+            color: #363636;
+            background-color: #fff;
+            border: #c9c9c9 solid 1px;
+            border-radius: 1px;
+            transition: 0.3s all cubic-bezier(0.17, 0.85, 0.32, 1.25);
+        }
+
+        input[type=text]:focus,
+        input[type=password]:focus {
+            transform: scale(1,2);
+        }
+
+        button[type=submit] {
+            margin: 1px;
+            width: 100%;
+            border: none;
+            color: #fff;
+            background-color: hsl(12, 78%, 30%);
+            padding: 30px;
+            font-size: 30px;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.2s all ease-in-out;
+        }
+
+        button[type-submit]:hover {
+            background-color: #eaa404;
+        }
+
+        section aside p {
+            font-size: 16px;
+            text-align: center;
+            margin-top: 10px;
+            color: #555;
+        }
+
+        section aside p a {
+            color: #f15e64;
+            text-decoration: underline;
+        }
+
+        section aside p a:hover {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <aside>
+            <h1>Registro</h1>
+            <h2>Para acceder, favor de ingresar sus datos aquí:</h2>
+            <form action="">
+                <input type="text" placeholder="Nombre" required>
+                <input type="text" placeholder="Apellido P" required>
+                <input type="text" placeholder="Apellido M" required>
+                <input type="number" placeholder="Edad" maxlength="2" required>
+                <input type="date" placeholder="Fecha de nacimiento" required>
+                <input type="text" placeholder="Correo" required/ >
+                <input type="password" placeholder="Password" required/>
+                
+            </form>
+            <a href="Avance 2.html"><button type="submit">Entrar</button></a>
+        </aside>
+    </section>
+</center>
+</body>
+</html>

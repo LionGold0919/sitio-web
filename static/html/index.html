@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | KA'AMBES</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ============================================= */
+        /* --- PALETA DE COLORES "Tierra, Códice y Agave" --- */
+        /* ============================================= */
+        :root {
+            /* Acentos Principales (Rojo Tierra / Terracota) */
+            --color-primario: hsl(157, 76%, 21%);   /* Botones, Enlaces */
+            --color-primario-hover: hsl(12, 58%, 40%);    /* Hover */
+
+            /* Neutros (Texto y Fondo) */
+            --color-texto-principal: hsl(210, 26%, 7%);  /* Títulos (Casi Negro) */
+            --color-texto-secundario: hsl(0, 0%, 47%); /* Subtítulos (Gris) */
+            --color-fondo-tarjeta: hsl(0, 0%, 100%);     /* Blanco */
+            --color-borde: hsl(0, 0%, 87%);          /* Gris claro para bordes */
+        }
+
+        /* ============================================= */
+        /* --- ESTILOS GENERALES Y DE FONDO --- */
+        /* ============================================= */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-image: url('/static/img/Jaguar2.jpg'); 
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-attachment: fixed; 
+        }
+
+        section {
+            width: 100%;
+            min-height: 100vh; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 0; 
+            position: relative; 
+        }
+
+        section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); 
+            z-index: 1; 
+        }
+
+        /* ============================================= */
+        /* --- ESTILOS DEL FORMULARIO (Tarjeta de Login) --- */
+        /* ============================================= */
+
+        section aside {
+            position: relative; 
+            z-index: 2;
+            width: 90%; 
+            max-width: 450px; 
+            background-color: var(--color-fondo-tarjeta);
+            border-radius: 16px; 
+            padding: 2.5rem 2rem; 
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); 
+            text-align: center; 
+        }
+
+        section aside h1 {
+            font-family: 'Rubik', sans-serif;
+            font-size: 2rem; 
+            color: var(--color-texto-principal);
+            margin-bottom: 0.5rem;
+        }
+
+        section aside h2 {
+            font-family: 'Rubik', sans-serif;
+            font-size: 1.1rem; 
+            margin-bottom: 2rem;
+            color: var(--color-texto-secundario);
+            font-weight: 500;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        input[type=email],
+        input[type=password] {
+            width: 100%; 
+            padding: 15px; 
+            font-size: 1rem; 
+            margin-bottom: 1rem; 
+            color: var(--color-texto-principal);
+            background-color: #f9f9f9;
+            border: 1px solid var(--color-borde);
+            border-radius: 8px; 
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        input[type=email]:focus,
+        input[type=password]:focus {
+            border-color: var(--color-primario);
+            box-shadow: 0 0 0 3px hsla(12, 78%, 44%, 0.3);
+            outline: none; 
+        }
+
+        button[type=submit] {
+            width: 100%;
+            border: none;
+            color: var(--color-fondo-tarjeta);
+            background-color: var(--color-primario);
+            padding: 16px 20px;
+            font-family: 'Rubik', sans-serif;
+            font-size: 1.1rem; 
+            font-weight: 700;
+            text-transform: uppercase;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        button[type=submit]:hover {
+            background-color: var(--color-primario-hover);
+        }
+
+        section aside p {
+            font-size: 0.95rem; 
+            text-align: center;
+            margin-top: 1.5rem;
+            color: var(--color-texto-secundario);
+        }
+
+        section aside p a {
+            color: var(--color-primario);
+            text-decoration: none;
+            font-weight: 700;
+            transition: text-decoration 0.3s ease;
+        }
+
+        section aside p a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    
+    <section>
+        <aside>
+            <h1>Mi login</h1>
+            <h2>Para acceder, favor de ingresar sus datos aquí:</h2>
+            
+            <form action="Avance 2.html" method="GET">
+                <input type="email" placeholder="Correo" required/>
+                <input type="password" placeholder="Password" required/>
+                
+                <button type="submit">Entrar</button>
+            </form>
+            
+            <p>¿No estas registrado? <a href="register.html">Regístrate aquí</a></p>
+        </aside>
+    </section>
+
+</body>
+</html>

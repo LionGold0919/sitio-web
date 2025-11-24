@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card large">
+  <h2>Contenidos</h2>
+  <a href="{{ url_for('editar_contenido.') }}">➕ Nuevo contenido</a>
+
+  <table>
+    <thead><tr><th>Título</th><th>Ruta</th><th>Acciones</th></tr></thead>
+    <tbody>
+      {% for c in contenidos %}
+      <tr>
+        <td>{{ c.titulo }}</td>
+        <td>{{ c.ruta }}</td>
+        <td>
+          <a href="{{ url_for('editar_contenido', id=c._id) }}">Editar</a>
+          <form method="POST" action="{{ url_for('eliminar_contenido', id=c._id) }}" style="display:inline">
+            <button type="submit" onclick="return confirm('Eliminar contenido?')">Eliminar</button>
+          </form>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}
